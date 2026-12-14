@@ -15,7 +15,7 @@
 
 ### 🎯 About Me
 
-- 🎓 Final-year **B.Tech, CSE (IoT)** at **SVCET, Tirupati** (JNTUA – R23)
+- 🎓 Final-year **B.Tech, CSE (IoT)**
 - 🔧 I build things that live between hardware and intelligence — **ESP32 boards, sensors, and models that run at the edge**
 - 🤖 Currently exploring **TinyML** and **Edge Impulse** to bring ML onto microcontrollers
 - 🌱 Background in **embedded C, IoT protocols (I2C/SPI/UART/MQTT), and applied ML/AI**
