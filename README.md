@@ -62,7 +62,7 @@
       <a href="https://github.com/NANDYALA-NEELAKANTESWAR-REDDY/portfolio">Repo →</a>
     </td>
     <td width="50%">
-      <h4>🤖 Trikael Robotics</h4>
+      <h4>🤖 RFID SMART ACCESS CONTROL</h4>
       Robotics project exploring hardware + control logic for an intelligent companion-style build.
       <br/><br/>
       <a href="https://github.com/NANDYALA-NEELAKANTESWAR-REDDY/trikael-robotics">Repo →</a>
