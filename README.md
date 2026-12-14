@@ -65,7 +65,7 @@
       <h4>🤖 RFID SMART ACCESS CONTROL</h4>
       Robotics project exploring hardware + control logic for an intelligent companion-style build.
       <br/><br/>
-      <a href="https://github.com/NANDYALA-NEELAKANTESWAR-REDDY/trikael-robotics">Repo →</a>
+      <a href="https://github.com/NANDYALA-NEELAKANTESWAR-REDDY/RFID_SMART_ACCESS">Repo →</a>
     </td>
   </tr>
   <tr>
